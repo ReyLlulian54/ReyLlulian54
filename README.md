@@ -26,5 +26,5 @@ Bienvenidos a mi GitHub. Soy un desarrollador en formación apasionado por const
 
 ### 📫 Conecta conmigo
 
-* 💼 **LinkedIn:** [[Enlaza tu perfil de LinkedIn aquí](https://www.linkedin.com/in/julian-vidal-jorquera-4a4474429/)]
+* 💼 **LinkedIn:** [Julián Vidal](www.linkedin.com/in/julian-vidal-jorquera-4a4474429)]
 * ✉️ **Correo:** [julian.vidal.jo@gmail.com](mailto:julian.vidal.jo@gmail.com)
